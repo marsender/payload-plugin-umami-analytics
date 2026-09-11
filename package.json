@@ -1,6 +1,6 @@
 {
   "name": "@marsender/payload-plugin-umami-analytics",
-  "version": "3.86.8",
+  "version": "3.89.0",
   "description": "Umami Analytics plugin for Payload CMS with multi-tenant support",
   "keywords": [
     "payload",
