@@ -28,6 +28,6 @@ type Props = {
  * />
  * ```
  */
-export declare function UmamiScript({ umamiUrl, websiteId, proxyPath }: Props): import("react/jsx-runtime").JSX.Element | null;
+export declare function UmamiScript({ umamiUrl, websiteId, proxyPath }: Props): import("react").JSX.Element | null;
 export {};
 //# sourceMappingURL=index.d.ts.map
