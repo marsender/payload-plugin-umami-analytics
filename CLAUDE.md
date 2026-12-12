@@ -111,10 +111,8 @@ pnpm update payload@<version> @payloadcms/next@<version> @payloadcms/ui@<version
 # Full validation before commit
 pnpm type-check && pnpm build && pnpm lint
 
-# Commit and tag release
-git add .
-git commit -m "<message>"
-git push
+# Release: lemodule's /upgrade-payload skill runs scripts/rebuild-plugin.sh, which builds,
+# commits, pushes and tags. By hand, the user runs:
 git tag v<version>
 git push origin v<version>
 ```
